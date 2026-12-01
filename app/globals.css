@@ -1,4 +1,6 @@
 :root {
+  /* Corners of buttons, inputs and labels. Matches the app. */
+  --r-btn: 8px;
   --ink: #000000;
   --void: #060505;
   --surface: #0c0b09;
@@ -72,7 +74,7 @@ header {
 
 .btn {
   display: inline-flex; align-items: center; gap: 9px;
-  padding: 12px 24px; border-radius: 999px;
+  padding: 12px 24px; border-radius: var(--r-btn);
   background: var(--gold); border: 1px solid var(--gold); color: #120f07;
   font: 600 13px/1 var(--sans); cursor: pointer;
   transition: transform 400ms var(--ease), background 400ms var(--ease), box-shadow 400ms var(--ease);
@@ -123,7 +125,7 @@ header {
 .tag {
   display: inline-flex; align-items: center; gap: 10px;
   font: 500 10px/1 var(--mono); letter-spacing: 0.18em; text-transform: uppercase;
-  color: var(--gold); border: 1px solid var(--hair); border-radius: 999px; padding: 9px 18px;
+  color: var(--gold); border: 1px solid var(--hair); border-radius: var(--r-btn); padding: 9px 18px;
   background: rgba(204, 180, 120, 0.08);
   box-shadow: 0 0 40px -12px rgba(204, 180, 120, 0.45);
 }
@@ -192,7 +194,7 @@ header {
 }
 .loop-pills li {
   font: 500 11px/1 var(--mono); letter-spacing: 0.04em;
-  color: var(--paper); border: 1px solid var(--hair); border-radius: 999px;
+  color: var(--paper); border: 1px solid var(--hair); border-radius: var(--r-btn);
   padding: 7px 10px; background: rgba(204, 180, 120, 0.06);
 }
 .hero .note { margin-top: 22px; color: var(--paper-faint); font: 11.5px/1.6 var(--mono); }
@@ -349,7 +351,7 @@ code, .mono { font: 12.5px/1.6 var(--mono); }
 .signup form { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
 .signup form button.btn { flex-shrink: 0; border: 1px solid var(--gold); }
 .signup input[type="email"] {
-  flex: 1; min-width: 220px; padding: 14px 18px; border-radius: 999px;
+  flex: 1; min-width: 220px; padding: 14px 18px; border-radius: var(--r-btn);
   background: #080706; border: 1px solid var(--hair); color: var(--paper); font: 14px var(--sans);
   transition: border-color 300ms var(--ease);
 }
@@ -371,7 +373,7 @@ code, .mono { font: 12.5px/1.6 var(--mono); }
   display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-top: 8px;
 }
 .open-form input[type="text"] {
-  flex: 1; min-width: 220px; padding: 14px 18px; border-radius: 999px;
+  flex: 1; min-width: 220px; padding: 14px 18px; border-radius: var(--r-btn);
   background: #080706; border: 1px solid var(--hair); color: var(--paper); font: 13px var(--mono);
 }
 .open-form input[type="text"]:focus { outline: none; border-color: rgba(204, 180, 120, 0.4); }
