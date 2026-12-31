@@ -128,7 +128,7 @@ export default function Page() {
             {[
               { n: "8", label: "model providers" },
               { n: "34", label: "automated tests" },
-              { n: "0", label: "surprise writes" },
+              { n: "Diff", label: "before every write" },
               { n: "MIT", label: "open source" },
             ].map((s) => (
               <div key={s.label} className="stat">
