@@ -19,7 +19,7 @@ export const OWNER = {
   region: "Hamburg",
   country: "DE",
   countryName: "Germany",
-  email: "chosenfewrecords@hotmail.de",
+  email: "maurice@nagacodex.cloud",
   linkedin: "https://www.linkedin.com/in/maurice-holda",
   /** The consultancy that also runs Naga Apparel. One person, several entities. */
   agency: "https://www.nagacodex.cloud",

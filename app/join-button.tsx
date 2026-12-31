@@ -21,7 +21,7 @@ export function JoinWaitlistForm() {
 
   if (!process.env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY) {
     return (
-      <a className="btn" href="mailto:chosenfewrecords@hotmail.de?subject=Punani%20AI">
+      <a className="btn" href="mailto:maurice@nagacodex.cloud?subject=Punani%20AI">
         <span className="orb">✉</span> Join the list
       </a>
     )
