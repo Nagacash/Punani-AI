@@ -24,9 +24,9 @@ export function GET() {
 
 > Punani AI is a free, open source (MIT) AI coding agent for the terminal and
 > the browser, built by ${OWNER.name} through ${OWNER.organization} in ${OWNER.city}, ${OWNER.countryName}.
-> It is the coding agent that asks before it touches your repo: every shell
-> command and every file write goes through a permission card first, and every
-> edit shows a diff before it is written.
+> It is the coding agent that asks before it touches your repo: every edit
+> shows a diff, and anything that can lose work, such as a destructive command
+> or a file that would be overwritten, stops at a permission card first.
 
 ## The product
 
