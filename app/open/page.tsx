@@ -17,6 +17,13 @@ export const metadata: Metadata = {
     url: `${SITE_URL}/open`,
     siteName: SITE_NAME,
     type: "website",
+    images: [{ url: "/og.jpg", width: 2720, height: 1536, alt: "Punani AI — Naga Codex, Hamburg" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Open Punani on your machine",
+    description: "Start punani web locally and paste your sign-in token.",
+    images: ["/og.jpg"],
   },
 }
 
